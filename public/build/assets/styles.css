@@ -1,0 +1,27 @@
+*{font-family:'DM Sans',sans-serif}
+h1,h2,h3,.font-display{font-family:'Playfair Display',serif}
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:#f5f3ef}
+::-webkit-scrollbar-thumb{background:#c45c0a;border-radius:3px}
+.mesh-bg{background:radial-gradient(ellipse at 20% 50%,rgba(237,144,32,.08) 0%,transparent 60%),radial-gradient(ellipse at 80% 20%,rgba(163,66,12,.06) 0%,transparent 50%),radial-gradient(ellipse at 50% 80%,rgba(240,183,102,.07) 0%,transparent 50%),#fdf8f0}
+.dark-mesh{background:radial-gradient(ellipse at 20% 50%,rgba(196,92,10,.15) 0%,transparent 60%),radial-gradient(ellipse at 80% 20%,rgba(237,144,32,.1) 0%,transparent 50%),#1a1510}
+.glass-card{background:rgba(255,252,245,.85);backdrop-filter:blur(12px);border:1px solid rgba(237,144,32,.15)}
+.hover-lift{transition:transform .3s ease,box-shadow .3s ease}
+.hover-lift:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(26,21,16,.15)}
+.book-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(180deg,#e07710,#a3420c);border-radius:4px 0 0 4px;transition:width .3s ease}
+.book-card:hover::before{width:8px}
+.alert-pulse{animation:alertPulse 2s ease-in-out infinite}
+@keyframes alertPulse{0%,100%{box-shadow:0 0 0 0 rgba(239,68,68,.2)}50%{box-shadow:0 0 0 8px rgba(239,68,68,0)}}
+.stagger-1{animation:slideUp .5s ease-out .1s both}
+.stagger-2{animation:slideUp .5s ease-out .2s both}
+.stagger-3{animation:slideUp .5s ease-out .3s both}
+.stagger-4{animation:slideUp .5s ease-out .4s both}
+.stagger-5{animation:slideUp .5s ease-out .5s both}
+.nav-active{background:linear-gradient(135deg,#e07710,#c45c0a);color:#fff!important;box-shadow:0 4px 12px rgba(224,119,16,.35)}
+.toast-enter{animation:toastIn .4s cubic-bezier(.175,.885,.32,1.275) forwards}
+@keyframes toastIn{from{opacity:0;transform:translateX(100%) scale(.8)}to{opacity:1;transform:translateX(0) scale(1)}}
+body::after{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='.03'/%3E%3C/svg%3E");pointer-events:none;z-index:9999;opacity:.4}
+@keyframes fadeIn{0%{opacity:0}100%{opacity:1}}
+@keyframes slideUp{0%{opacity:0;transform:translateY(20px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes slideDown{0%{opacity:0;transform:translateY(-10px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}

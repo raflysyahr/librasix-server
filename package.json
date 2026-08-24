@@ -1,0 +1,22 @@
+{
+    "$schema": "https://www.schemastore.org/package.json",
+    "private": true,
+    "type": "module",
+    "dependencies": {
+        "alpinejs": "^3.14.8",
+        "chart.js": "^4.4.7",
+        "esbuild-android-arm64": "^0.15.18"
+    },
+    "devDependencies": {
+        "autoprefixer": "^10.4",
+        "concurrently": "^9.0.1",
+        "postcss": "^8.4",
+        "tailwindcss": "^3.4",
+        "vite": "7.3"
+    },
+    "scripts": {
+        "build:css": "tailwindcss -i ./resources/css/app.css -o ./public/build/assets/app.css --minify",
+        "build": "npm run build:css",
+        "dev": "tailwindcss -i ./resources/css/app.css -o ./public/build/assets/app.css --watch"
+    }
+}

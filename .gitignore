@@ -1,0 +1,50 @@
+# Laravel
+/vendor/
+/node_modules/
+.env
+.env.backup
+.env.production
+/storage/
+/bootstrap/cache/
+
+# Composer
+composer.phar
+
+# NPM
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Testing
+.phpunit.cache/
+.phpunit.result.cache
+
+# IDE
+/.vscode/
+/.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AI Tools
+.opencode/
+/.opencode/
+.claude/
+AGENTS.md
+session*
+*.session*
+
+
+# Misc
+.fleet
+.taskkey
+.phpactor.json
+Homestead.json
+Homestead.yaml
+auth.json
+
+# Local artifacts
+/librasix-updated.zip
+/graphify-out/
+/.agents/
